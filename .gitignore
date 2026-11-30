@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Licensed / generated data (Datastream data may not be redistributed)
+01_data/*
+!01_data/.gitkeep
+03_results/*
+!03_results/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
